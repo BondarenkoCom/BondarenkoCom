@@ -27,18 +27,6 @@ Open to remote QA roles and contract work.
 | Data & access control | SQL, browser DevTools, authentication, sessions, permissions and data isolation within authorized scope |
 | CI/CD & diagnostics | Jenkins, Docker, Bitbucket Pipelines, GitLab CI, Git, Jira, logs and failure investigation |
 
-## Public QA portfolio
-
-| Repository | What you can inspect |
-| --- | --- |
-| [RestApiTests](https://github.com/BondarenkoCom/RestApiTests) | C#/.NET 6 and NUnit tests against public NASA APIs; HTTP assertions, JSON validation and reusable helpers |
-| [QaAutomationWebSocketProject](https://github.com/BondarenkoCom/QaAutomationWebSocketProject) | C# integration testing example with WebSocket, REST and supporting test components |
-| [SeleniumPageObjectExample](https://github.com/BondarenkoCom/SeleniumPageObjectExample) | C# Selenium browser automation using the Page Object pattern |
-| [JenkinsPipelineWindows](https://github.com/BondarenkoCom/JenkinsPipelineWindows) | PowerShell example for Windows-based Jenkins automation |
-| [WinPulse](https://github.com/BondarenkoCom/WinPulse) | Portable Windows diagnostics, structured evidence collection and performance sampling |
-
-These repositories are examples and personal projects, not a copy of my complete commercial test suites. Some are historical samples and may require environment or dependency updates.
-
 ## Current engineering work
 
 I contribute to [Vertical Unit](https://vertical-unit.org/), an independent software engineering team. My work includes QA, API integrations, backend workflows, defect investigation and internal automation.
